@@ -42,27 +42,6 @@ _data = {
 &"move": SubResource("1")
 }
 
-[sub_resource type="Animation" id="2"]
-length = 8.0
-loop_mode = 1
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath(".:position")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0, 4, 8),
-"transitions": PackedFloat32Array(1, 1, 1),
-"update": 0,
-"values": [Vector2(-28, 645), Vector2(-28, 350), Vector2(-28, 645)]
-}
-
-[sub_resource type="AnimationLibrary" id="AnimationLibrary_frb4n"]
-_data = {
-&"move": SubResource("2")
-}
-
 [node name="Level" type="Node2D" unique_id=312260147]
 process_mode = 1
 
@@ -1070,6 +1049,13 @@ position = Vector2(459, 637)
 scale = Vector2(0.8, 0.8)
 texture = ExtResource("11")
 
+[node name="Flower24" type="Sprite2D" parent="Flowers" unique_id=555898988]
+z_index = -1
+material = ExtResource("18")
+position = Vector2(229.00003, 202)
+scale = Vector2(15.408568, 3.044609)
+texture = ExtResource("11")
+
 [node name="Flower10" type="Sprite2D" parent="Flowers" unique_id=1637249318]
 z_index = -1
 material = ExtResource("18")
@@ -1219,6 +1205,28 @@ position = Vector2(30, 0)
 [node name="Coin3" parent="Coins/CoinsHorizontal1" unique_id=648774255 instance=ExtResource("4")]
 position = Vector2(60, 0)
 
+[node name="CoinsHorizontal4" type="Node2D" parent="Coins" unique_id=623496072]
+position = Vector2(-40, 262)
+
+[node name="Coin" parent="Coins/CoinsHorizontal4" unique_id=143622931 instance=ExtResource("4")]
+
+[node name="Coin2" parent="Coins/CoinsHorizontal4" unique_id=2002428764 instance=ExtResource("4")]
+position = Vector2(30, 0)
+
+[node name="Coin3" parent="Coins/CoinsHorizontal4" unique_id=1082638533 instance=ExtResource("4")]
+position = Vector2(60, 0)
+
+[node name="CoinsHorizontal5" type="Node2D" parent="Coins" unique_id=610277810]
+position = Vector2(-141, 44)
+
+[node name="Coin" parent="Coins/CoinsHorizontal5" unique_id=1649528537 instance=ExtResource("4")]
+
+[node name="Coin2" parent="Coins/CoinsHorizontal5" unique_id=1040251151 instance=ExtResource("4")]
+position = Vector2(30, 0)
+
+[node name="Coin3" parent="Coins/CoinsHorizontal5" unique_id=2026844358 instance=ExtResource("4")]
+position = Vector2(60, 0)
+
 [node name="CoinsHorizontal3" type="Node2D" parent="Coins" unique_id=163293025]
 position = Vector2(154, 43)
 
@@ -1289,24 +1297,27 @@ position = Vector2(60, 0)
 
 [node name="Platform" parent="Platforms" unique_id=587856753 instance=ExtResource("3")]
 z_index = 0
-position = Vector2(707, 400)
+position = Vector2(800, 620)
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="Platforms/Platform" unique_id=2121692263]
 callback_mode_process = 0
 libraries/ = SubResource("AnimationLibrary_knmjc")
 autoplay = &"move"
 
-[node name="Platform2" parent="Platforms" unique_id=944820660 instance=ExtResource("3")]
-position = Vector2(-28, 645)
+[node name="Platform3" parent="Platforms" unique_id=370528663 instance=ExtResource("3")]
+z_index = 0
+position = Vector2(645, 274)
+scale = Vector2(0.5732979, 0.81142783)
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="Platforms/Platform2" unique_id=457546637]
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Platforms/Platform3" unique_id=1668796233]
+root_node = NodePath("../../Platform3")
 callback_mode_process = 0
-libraries/ = SubResource("AnimationLibrary_frb4n")
+libraries/ = SubResource("AnimationLibrary_knmjc")
 autoplay = &"move"
 
 [node name="PlatformStatic" type="StaticBody2D" parent="Platforms" unique_id=2045322115]
 z_index = -1
-position = Vector2(611, 135)
+position = Vector2(619, 133.00002)
 rotation = 0.355618
 collision_layer = 16
 collision_mask = 0
@@ -1323,11 +1334,131 @@ texture = ExtResource("6")
 position = Vector2(-3.20203, -8.41145)
 polygon = PackedVector2Array(-170.838, 7.9798, -90.8381, -15.201, 95.0401, -20.233, 83.4959, 3.25599, -51.1185, 8.44958, -176.787, 34.856)
 
+[node name="PlatformStatic3" type="StaticBody2D" parent="Platforms" unique_id=1622416256]
+z_index = -1
+position = Vector2(-117.00001, 541)
+rotation = 0.355618
+collision_layer = 16
+collision_mask = 0
+
+[node name="Sprite2" type="Sprite2D" parent="Platforms/PlatformStatic3" unique_id=1220784888]
+position = Vector2(-88.692, 10.5003)
+rotation = -0.246293
+texture = ExtResource("6")
+
+[node name="Sprite2D" type="Sprite2D" parent="Platforms/PlatformStatic3" unique_id=1493552533]
+texture = ExtResource("6")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Platforms/PlatformStatic3" unique_id=826403103]
+position = Vector2(-3.20203, -8.41145)
+polygon = PackedVector2Array(-170.838, 7.9798, -90.8381, -15.201, 95.0401, -20.233, 83.4959, 3.25599, -51.1185, 8.44958, -176.787, 34.856)
+
+[node name="PlatformStatic5" type="StaticBody2D" parent="Platforms" unique_id=1186880333]
+z_index = -1
+position = Vector2(-18, 318)
+rotation = 0.355618
+collision_layer = 16
+collision_mask = 0
+
+[node name="Sprite2" type="Sprite2D" parent="Platforms/PlatformStatic5" unique_id=123472219]
+position = Vector2(-88.692, 10.5003)
+rotation = -0.246293
+texture = ExtResource("6")
+
+[node name="Sprite2D" type="Sprite2D" parent="Platforms/PlatformStatic5" unique_id=1877705375]
+texture = ExtResource("6")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Platforms/PlatformStatic5" unique_id=211833858]
+position = Vector2(-3.20203, -8.41145)
+polygon = PackedVector2Array(-170.838, 7.9798, -90.8381, -15.201, 95.0401, -20.233, 83.4959, 3.25599, -51.1185, 8.44958, -176.787, 34.856)
+
+[node name="PlatformStatic6" type="StaticBody2D" parent="Platforms" unique_id=1665412018]
+z_index = -1
+position = Vector2(-184, 80.000015)
+rotation = 0.355618
+collision_layer = 16
+collision_mask = 0
+
+[node name="Sprite2" type="Sprite2D" parent="Platforms/PlatformStatic6" unique_id=1905693981]
+position = Vector2(-88.692, 10.5003)
+rotation = -0.246293
+texture = ExtResource("6")
+
+[node name="Sprite2D" type="Sprite2D" parent="Platforms/PlatformStatic6" unique_id=384134871]
+texture = ExtResource("6")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Platforms/PlatformStatic6" unique_id=467568669]
+position = Vector2(-3.20203, -8.41145)
+polygon = PackedVector2Array(-170.838, 7.9798, -90.8381, -15.201, 95.0401, -20.233, 83.4959, 3.25599, -51.1185, 8.44958, -176.787, 34.856)
+
+[node name="PlatformStatic6" type="StaticBody2D" parent="Platforms/PlatformStatic6" unique_id=665131736]
+z_index = -1
+position = Vector2(198.79138, -202.90884)
+rotation = -0.4898746
+collision_layer = 16
+collision_mask = 0
+
+[node name="Sprite2" type="Sprite2D" parent="Platforms/PlatformStatic6/PlatformStatic6" unique_id=339106926]
+position = Vector2(-88.692, 10.5003)
+rotation = -0.246293
+texture = ExtResource("6")
+
+[node name="Sprite2D" type="Sprite2D" parent="Platforms/PlatformStatic6/PlatformStatic6" unique_id=880420275]
+texture = ExtResource("6")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Platforms/PlatformStatic6/PlatformStatic6" unique_id=63898489]
+position = Vector2(-3.20203, -8.41145)
+polygon = PackedVector2Array(-170.838, 7.9798, -90.8381, -15.201, 95.0401, -20.233, 83.4959, 3.25599, -51.1185, 8.44958, -176.787, 34.856)
+
+[node name="PlatformStatic4" type="StaticBody2D" parent="Platforms" unique_id=547631475]
+z_index = -1
+position = Vector2(-186.00003, 466.00006)
+rotation = 0.355618
+scale = Vector2(0.86644536, 2.127047)
+collision_layer = 16
+collision_mask = 0
+
+[node name="Sprite2" type="Sprite2D" parent="Platforms/PlatformStatic4" unique_id=1844741918]
+position = Vector2(-88.692, 10.5003)
+rotation = -0.246293
+texture = ExtResource("6")
+
+[node name="Sprite2D" type="Sprite2D" parent="Platforms/PlatformStatic4" unique_id=2069270911]
+texture = ExtResource("6")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Platforms/PlatformStatic4" unique_id=370813346]
+position = Vector2(-3.20203, -8.41145)
+polygon = PackedVector2Array(-170.838, 7.9798, -90.8381, -15.201, 95.0401, -20.233, 83.4959, 3.25599, -51.1185, 8.44958, -176.787, 34.856)
+
+[node name="PlatformStatic2" type="StaticBody2D" parent="Platforms" unique_id=2063944099]
+z_index = -1
+position = Vector2(353, 94)
+rotation = 0.03256637
+scale = Vector2(1.553121, 0.8650222)
+collision_layer = 16
+collision_mask = 0
+
+[node name="Sprite2" type="Sprite2D" parent="Platforms/PlatformStatic2" unique_id=504895130]
+position = Vector2(-88.692, 10.5003)
+rotation = -0.246293
+texture = ExtResource("6")
+
+[node name="Sprite2D" type="Sprite2D" parent="Platforms/PlatformStatic2" unique_id=1806893391]
+texture = ExtResource("6")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Platforms/PlatformStatic2" unique_id=1267675643]
+position = Vector2(-3.20203, -8.41145)
+polygon = PackedVector2Array(-170.838, 7.9798, -90.8381, -15.201, 95.0401, -20.233, 83.4959, 3.25599, -51.1185, 8.44958, -176.787, 34.856)
+
 [node name="Enemies" type="Node" parent="." unique_id=1948211311]
 
 [node name="Enemy2" parent="Enemies" unique_id=1695983456 instance=ExtResource("2")]
 z_index = 2
 position = Vector2(544, 355)
+
+[node name="Enemy5" parent="Enemies" unique_id=596459649 instance=ExtResource("2")]
+z_index = 2
+position = Vector2(87, 296)
 
 [node name="Enemy3" parent="Enemies" unique_id=1029635112 instance=ExtResource("2")]
 z_index = 2
@@ -1345,6 +1476,13 @@ position = Vector2(395, 53)
 z_index = 1
 material = ExtResource("18")
 position = Vector2(587, 586)
+texture = ExtResource("14")
+
+[node name="T11" type="Sprite2D" parent="Trees" unique_id=1728602294]
+z_index = 1
+material = ExtResource("18")
+position = Vector2(-123, 384)
+scale = Vector2(4.6434875, 0.60912067)
 texture = ExtResource("14")
 
 [node name="T4" type="Sprite2D" parent="Trees" unique_id=1276201274]
