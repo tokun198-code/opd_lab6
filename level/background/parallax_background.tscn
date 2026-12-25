@@ -14,15 +14,17 @@ scroll_base_scale = Vector2(0.1, 0)
 motion_scale = Vector2(0.2, 1)
 
 [node name="Sprite2D" type="Sprite2D" parent="Sky" unique_id=1359299609]
-position = Vector2(-809, 58)
+modulate = Color(0.6171875, 0.043847155, 0, 1)
+z_index = -24
+position = Vector2(-934, -640)
 scale = Vector2(1.2, 1.2)
 texture = ExtResource("2")
 centered = false
 
 [node name="Sprite2" type="Sprite2D" parent="Sky" unique_id=468932379]
-position = Vector2(-809, 0)
-scale = Vector2(1.2, 1.2)
-texture = ExtResource("2")
+z_index = -14
+position = Vector2(-590, -504.99997)
+scale = Vector2(0.2, 0.2)
 centered = false
 
 [node name="Clouds" type="ParallaxLayer" parent="." unique_id=890404082]
@@ -33,102 +35,123 @@ motion_offset = Vector2(-550, 0)
 position = Vector2(-780, 0)
 
 [node name="Sprite2" type="Sprite2D" parent="Clouds/CloudGroup1" unique_id=1862522225]
+modulate = Color(0.37109375, 0.04337211, 0.051678624, 1)
 position = Vector2(470, 4)
 texture = ExtResource("5")
 centered = false
 
 [node name="Sprite3" type="Sprite2D" parent="Clouds/CloudGroup1" unique_id=834546288]
+modulate = Color(0.37109375, 0.04337211, 0.051678624, 1)
 position = Vector2(726, 91)
 texture = ExtResource("3")
 centered = false
 
 [node name="Sprite4" type="Sprite2D" parent="Clouds/CloudGroup1" unique_id=1653037738]
+modulate = Color(0.37109375, 0.04337211, 0.051678624, 1)
 position = Vector2(1133, 113)
 texture = ExtResource("3")
 centered = false
 
 [node name="Sprite5" type="Sprite2D" parent="Clouds/CloudGroup1" unique_id=759017807]
+modulate = Color(0.37109375, 0.04337211, 0.051678624, 1)
 position = Vector2(1513, 165)
 texture = ExtResource("3")
 centered = false
 
 [node name="Sprite6" type="Sprite2D" parent="Clouds/CloudGroup1" unique_id=1952522042]
+modulate = Color(0.37109375, 0.04337211, 0.051678624, 1)
 position = Vector2(396, 109)
 texture = ExtResource("7")
 centered = false
 
 [node name="CloudGroup2" type="Node2D" parent="Clouds" unique_id=1172299083]
+modulate = Color(0.37109375, 0.04337211, 0.051678624, 1)
 
 [node name="Sprite1" type="Sprite2D" parent="Clouds/CloudGroup2" unique_id=1314565394]
+modulate = Color(0.37109375, 0.04337211, 0.051678624, 1)
 position = Vector2(-135, 213)
 texture = ExtResource("5")
 centered = false
 
 [node name="Sprite5" type="Sprite2D" parent="Clouds/CloudGroup2" unique_id=2056847528]
+modulate = Color(0.37109375, 0.04337211, 0.051678624, 1)
 position = Vector2(19, 77)
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("7")
 centered = false
 
 [node name="Sprite7" type="Sprite2D" parent="Clouds/CloudGroup2" unique_id=348286720]
+modulate = Color(0.37109375, 0.04337211, 0.051678624, 1)
 position = Vector2(140, 261)
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("3")
 centered = false
 
 [node name="CloudGroup3" type="Node2D" parent="Clouds" unique_id=813657931]
+modulate = Color(0.37109375, 0.04337211, 0.051678624, 1)
 position = Vector2(390, 0)
 
 [node name="Sprite1" type="Sprite2D" parent="Clouds/CloudGroup3" unique_id=805534514]
+modulate = Color(0.37109375, 0.04337211, 0.051678624, 1)
 position = Vector2(1034, -60)
 texture = ExtResource("5")
 centered = false
 
 [node name="Sprite7" type="Sprite2D" parent="Clouds/CloudGroup3" unique_id=158689253]
+modulate = Color(0.37109375, 0.04337211, 0.051678624, 1)
 position = Vector2(491, 251)
 texture = ExtResource("5")
 centered = false
 
 [node name="Sprite2" type="Sprite2D" parent="Clouds/CloudGroup3" unique_id=1087716109]
+modulate = Color(0.37109375, 0.04337211, 0.051678624, 1)
 position = Vector2(545, 108)
 texture = ExtResource("5")
 centered = false
 
 [node name="Sprite3" type="Sprite2D" parent="Clouds/CloudGroup3" unique_id=1990681149]
+modulate = Color(0.37109375, 0.04337211, 0.051678624, 1)
 position = Vector2(-164, 212)
 texture = ExtResource("7")
 centered = false
 
 [node name="Sprite8" type="Sprite2D" parent="Clouds/CloudGroup3" unique_id=2099298747]
+modulate = Color(0.37109375, 0.04337211, 0.051678624, 1)
 position = Vector2(287, 220)
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("7")
 centered = false
 
 [node name="CloudGroup4" type="Node2D" parent="Clouds" unique_id=1225903956]
+modulate = Color(0.37109375, 0.04337211, 0.051678624, 1)
 position = Vector2(780, 0)
 
 [node name="Sprite1" type="Sprite2D" parent="Clouds/CloudGroup4" unique_id=1946183151]
+modulate = Color(0.37109375, 0.04337211, 0.051678624, 1)
 position = Vector2(-293, 64)
 texture = ExtResource("5")
 centered = false
 
 [node name="Sprite2" type="Sprite2D" parent="Clouds/CloudGroup4" unique_id=1946647720]
+modulate = Color(0.37109375, 0.04337211, 0.051678624, 1)
 position = Vector2(-229, 199)
 texture = ExtResource("5")
 centered = false
 
 [node name="Sprite5" type="Sprite2D" parent="Clouds/CloudGroup4" unique_id=549087312]
+modulate = Color(0.37109375, 0.04337211, 0.051678624, 1)
 position = Vector2(83, 115)
 texture = ExtResource("7")
 centered = false
 
 [node name="Sprite7" type="Sprite2D" parent="Clouds/CloudGroup4" unique_id=1689006211]
+modulate = Color(0.37109375, 0.04337211, 0.051678624, 1)
 position = Vector2(7, 177)
 texture = ExtResource("7")
 centered = false
 
 [node name="Sprite6" type="Sprite2D" parent="Clouds/CloudGroup4" unique_id=56027380]
+modulate = Color(0.37109375, 0.04337211, 0.051678624, 1)
 position = Vector2(226, 14)
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("7")
@@ -139,6 +162,7 @@ position = Vector2(0, 243)
 motion_scale = Vector2(0.2, 1)
 
 [node name="Sprite2D" type="Sprite2D" parent="Mountains2" unique_id=2061199205]
+modulate = Color(0.13671875, 0.015924297, 0, 1)
 position = Vector2(567, 301.2)
 texture = ExtResource("1")
 region_enabled = true
@@ -149,6 +173,7 @@ position = Vector2(0, 246)
 motion_scale = Vector2(0.4, 1)
 
 [node name="Sprite2D" type="Sprite2D" parent="Mountains1" unique_id=817827426]
+modulate = Color(1, 0, 0.012086868, 1)
 position = Vector2(437, 278.2)
 scale = Vector2(1.2, 1.2)
 texture = ExtResource("6")
