@@ -1552,6 +1552,7 @@ scale = Vector2(0.25, 0.25)
 texture = ExtResource("16_sui6v")
 
 [node name="T6" type="Sprite2D" parent="Trees" unique_id=1496306554]
+modulate = Color(1, 0.12095821, 0.06870544, 1)
 z_index = -3
 material = ExtResource("18")
 position = Vector2(422, 9)
