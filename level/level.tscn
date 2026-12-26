@@ -1466,7 +1466,7 @@ position = Vector2(492, 610)
 
 [node name="Enemy4" parent="Enemies" unique_id=2135398607 instance=ExtResource("2")]
 z_index = 2
-position = Vector2(395, 53)
+position = Vector2(355, 55)
 
 [node name="ParallaxBackground" parent="." unique_id=1950798943 instance=ExtResource("7")]
 
@@ -1518,7 +1518,7 @@ texture = ExtResource("15")
 [node name="T6" type="Sprite2D" parent="Trees" unique_id=1496306554]
 z_index = 1
 material = ExtResource("18")
-position = Vector2(422, 9)
+position = Vector2(501, 17)
 texture = ExtResource("15")
 
 [node name="T3" type="Sprite2D" parent="Trees" unique_id=1616648857]
