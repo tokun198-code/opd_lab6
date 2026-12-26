@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://cygtqanamu68e" path="res://level/level.tscn" id="3"]
 [ext_resource type="PackedScene" uid="uid://dsqy8lxrpip13" path="res://player/player.tscn" id="4"]
 [ext_resource type="PackedScene" uid="uid://nhpj5cy87771" path="res://gui/pause_menu_singleplayer.tscn" id="4_x6l06"]
+[ext_resource type="Texture2D" uid="uid://brhwryy2kloox" path="res://level/background/pk7mvs8m6w2f1.jpg" id="5_2olji"]
 
 [node name="Game" type="Node" unique_id=924924404]
 process_mode = 3
@@ -20,5 +21,15 @@ scale = Vector2(1, 1)
 layer = 100
 
 [node name="PauseMenu" parent="InterfaceLayer" unique_id=1388998718 instance=ExtResource("4_x6l06")]
+offset_left = 58.0
+offset_top = -5.0
+offset_right = 58.0
+offset_bottom = -5.0
+
+[node name="Pk7Mvs8m6w2f1" type="Sprite2D" parent="." unique_id=1937769774]
+z_index = -10
+position = Vector2(394, 65)
+scale = Vector2(0.5863095, 0.55340606)
+texture = ExtResource("5_2olji")
 
 [connection signal="coin_collected" from="Level/Player" to="InterfaceLayer/PauseMenu" method="_on_coin_collected"]

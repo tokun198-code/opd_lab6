@@ -3,6 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://gwsn8ufh1n7i" path="res://level/coin.webp" id="1"]
 [ext_resource type="AudioStream" uid="uid://df5qjknnq7dqx" path="res://player/coin_pickup.wav" id="3"]
 [ext_resource type="Script" uid="uid://bvwo136kojllt" path="res://level/coin.gd" id="4"]
+[ext_resource type="Texture2D" uid="uid://c23qhx2xhqtry" path="res://gui/161lfj5dvr9g1.jpeg" id="4_unj5s"]
 
 [sub_resource type="Animation" id="Animation_4kkvr"]
 length = 0.001
@@ -183,5 +184,10 @@ autoplay = &"spinning"
 shape = SubResource("3")
 
 [node name="Pickup" type="AudioStreamPlayer2D" parent="." unique_id=469882844]
+
+[node name="161Lfj5Dvr9g1" type="Sprite2D" parent="." unique_id=1738300192]
+position = Vector2(-2.9802322e-08, 0)
+scale = Vector2(0.022509003, 0.034658033)
+texture = ExtResource("4_unj5s")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
